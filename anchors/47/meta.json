@@ -1,0 +1,21 @@
+{
+  "id": 47,
+  "created_at": "2026-12-02T04:50:01.591892+00:00",
+  "cohort_count": 45,
+  "list_sha256": "6a3d293f6cb988aff23cd7d81fdc87462bd1882889d60c2dcb0937893e99a3c7",
+  "tokens": [
+    {
+      "tsa": "freetsa",
+      "gen_time": "2026-12-02T04:50:01Z",
+      "file": "freetsa.tst",
+      "sha256": "32df50eaa38d31fe167b3d470351ba2fcedfdcf9ebf6dd352bd00b3f342f126c"
+    },
+    {
+      "tsa": "digicert",
+      "gen_time": "2026-12-02T04:50:01Z",
+      "file": "digicert.tst",
+      "sha256": "b44d3b84765e242cd5e820e967ac94413a8add3d43c49ed2a871d1a61a8c4f46"
+    }
+  ],
+  "source": "https://ai-visibility-index-livid.vercel.app"
+}
