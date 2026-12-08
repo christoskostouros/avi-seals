@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:23:13.635Z",
+  "generated_at": "2026-12-08T16:58:56.908Z",
   "tsas": [
     {
       "key": "freetsa",
@@ -13,6 +13,22 @@
     }
   ],
   "anchors": [
+    {
+      "id": 53,
+      "created_at": "2026-12-08T04:50:02.032369+00:00",
+      "cohort_count": 57,
+      "list_sha256": "ebe557c85ba7097137a7e6ec3cf4a0bba94dc2dcf6eafe58234548b228557b1a",
+      "files": {
+        "list": "/methodology/seals/53/list.txt",
+        "tokens": [
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-08T04:50:01Z",
+            "file": "/methodology/seals/53/digicert.tst"
+          }
+        ]
+      }
+    },
     {
       "id": 52,
       "created_at": "2026-12-07T04:50:01.188465+00:00",

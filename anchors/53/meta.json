@@ -1,0 +1,15 @@
+{
+  "id": 53,
+  "created_at": "2026-12-08T04:50:02.032369+00:00",
+  "cohort_count": 57,
+  "list_sha256": "ebe557c85ba7097137a7e6ec3cf4a0bba94dc2dcf6eafe58234548b228557b1a",
+  "tokens": [
+    {
+      "tsa": "digicert",
+      "gen_time": "2026-12-08T04:50:01Z",
+      "file": "digicert.tst",
+      "sha256": "a5e6bb7aa9a441bbb779351305098d054ac4f13a7272f15221905cfcc6c0ed9b"
+    }
+  ],
+  "source": "https://ai-visibility-index-livid.vercel.app"
+}
