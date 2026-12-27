@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:58:56.908Z",
+  "generated_at": "2026-12-27T20:05:08.256Z",
   "tsas": [
     {
       "key": "freetsa",
@@ -13,6 +13,354 @@
     }
   ],
   "anchors": [
+    {
+      "id": 71,
+      "created_at": "2026-12-27T04:50:00.588032+00:00",
+      "cohort_count": 24,
+      "list_sha256": "2651c53d625e2a4f5f7edb44e77e37c3160d102cda8125b0bff27ecafe6b0d26",
+      "files": {
+        "list": "/methodology/seals/71/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-27T04:50:00.507Z",
+            "file": "/methodology/seals/71/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-27T04:50:00Z",
+            "file": "/methodology/seals/71/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 70,
+      "created_at": "2026-12-26T04:50:00.663303+00:00",
+      "cohort_count": 54,
+      "list_sha256": "8e7d258352ece2dad09b3177dabd9622e7057d56cd155495a05f44a5bf883c4c",
+      "files": {
+        "list": "/methodology/seals/70/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-26T04:50:00.582Z",
+            "file": "/methodology/seals/70/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-26T04:50:00Z",
+            "file": "/methodology/seals/70/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 69,
+      "created_at": "2026-12-25T04:50:00.633052+00:00",
+      "cohort_count": 54,
+      "list_sha256": "9938cacbae229e01b895fe16d89d7d6b87e71614e508682f4b01e690b9a76d41",
+      "files": {
+        "list": "/methodology/seals/69/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-25T04:50:00.547Z",
+            "file": "/methodology/seals/69/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-25T04:50:00Z",
+            "file": "/methodology/seals/69/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 68,
+      "created_at": "2026-12-24T04:50:00.594025+00:00",
+      "cohort_count": 54,
+      "list_sha256": "2f27a07091d8f73360935eed00c9a34eacc0e38cca1b15cf57a9d57db1ca2b53",
+      "files": {
+        "list": "/methodology/seals/68/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-24T04:50:00.511Z",
+            "file": "/methodology/seals/68/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-24T04:50:00Z",
+            "file": "/methodology/seals/68/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 67,
+      "created_at": "2026-12-23T04:50:00.622211+00:00",
+      "cohort_count": 54,
+      "list_sha256": "8b423adcf8fd113708f825e2b0671ba4dc4e6186408b5bf9084c148a034dbf4c",
+      "files": {
+        "list": "/methodology/seals/67/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-23T04:50:00.539Z",
+            "file": "/methodology/seals/67/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-23T04:50:00Z",
+            "file": "/methodology/seals/67/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 66,
+      "created_at": "2026-12-22T04:50:00.701189+00:00",
+      "cohort_count": 54,
+      "list_sha256": "a044ace2c6ae78a11e01397c928e99233de6a37e767a96421ee30a1c40077877",
+      "files": {
+        "list": "/methodology/seals/66/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-22T04:50:00.611Z",
+            "file": "/methodology/seals/66/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-22T04:50:00Z",
+            "file": "/methodology/seals/66/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 65,
+      "created_at": "2026-12-21T04:50:00.620073+00:00",
+      "cohort_count": 54,
+      "list_sha256": "16b50c5d3584057cfc4d39c2703ca80014a8d551cb43b72556d42c73c83834e0",
+      "files": {
+        "list": "/methodology/seals/65/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-21T04:50:00.531Z",
+            "file": "/methodology/seals/65/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-21T04:50:00Z",
+            "file": "/methodology/seals/65/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "created_at": "2026-12-20T04:50:01.545359+00:00",
+      "cohort_count": 80,
+      "list_sha256": "74d3cfc517be2227ba8dedca80cec9bcd6818f90cfc2ddba228161857b078c4d",
+      "files": {
+        "list": "/methodology/seals/64/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-20T04:50:01.425Z",
+            "file": "/methodology/seals/64/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-20T04:50:01Z",
+            "file": "/methodology/seals/64/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "created_at": "2026-12-19T04:50:01.3673+00:00",
+      "cohort_count": 48,
+      "list_sha256": "53d954e44e1ea235edd9178a735a9d2cc9d2533029a7548e090f0763854fa72c",
+      "files": {
+        "list": "/methodology/seals/63/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-19T04:50:01.24Z",
+            "file": "/methodology/seals/63/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-19T04:50:01Z",
+            "file": "/methodology/seals/63/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "created_at": "2026-12-18T04:50:01.151299+00:00",
+      "cohort_count": 49,
+      "list_sha256": "5db8e19c2b01ac2b119096e436eb495923278c263c249f83aba41d916282cc40",
+      "files": {
+        "list": "/methodology/seals/62/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-18T04:50:01.049Z",
+            "file": "/methodology/seals/62/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-18T04:50:00Z",
+            "file": "/methodology/seals/62/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "created_at": "2026-12-17T04:50:01.209116+00:00",
+      "cohort_count": 95,
+      "list_sha256": "ce0d55624d418374b3d3d22770acdd1fec166b23414b1c936c55b62168d33555",
+      "files": {
+        "list": "/methodology/seals/61/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-17T04:50:01.106Z",
+            "file": "/methodology/seals/61/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-17T04:50:00Z",
+            "file": "/methodology/seals/61/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "created_at": "2026-12-16T04:50:01.085943+00:00",
+      "cohort_count": 82,
+      "list_sha256": "f2ed5c166619b8b5228c4c4abfc124d0e768db83f3060acb581b3128d3fd267f",
+      "files": {
+        "list": "/methodology/seals/60/list.txt",
+        "tokens": [
+          {
+            "tsa": "freetsa",
+            "gen_time": "2026-12-16T04:50:00.988Z",
+            "file": "/methodology/seals/60/freetsa.tst"
+          },
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-16T04:50:00Z",
+            "file": "/methodology/seals/60/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "created_at": "2026-12-14T04:50:01.31431+00:00",
+      "cohort_count": 30,
+      "list_sha256": "e5e467bfef98d3ce5e46b9acd8483c36d92216a60401b9b35993e0961d60fae2",
+      "files": {
+        "list": "/methodology/seals/59/list.txt",
+        "tokens": [
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-14T04:50:01Z",
+            "file": "/methodology/seals/59/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "created_at": "2026-12-13T04:50:01.727283+00:00",
+      "cohort_count": 73,
+      "list_sha256": "1040f8acda7b39a50782d5433bca78d1c7d45e2ab2a0df8586d1f63a7bebd788",
+      "files": {
+        "list": "/methodology/seals/58/list.txt",
+        "tokens": [
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-13T04:50:01Z",
+            "file": "/methodology/seals/58/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "created_at": "2026-12-12T04:50:01.09806+00:00",
+      "cohort_count": 47,
+      "list_sha256": "1aa7766eaa5b280236b39f4e47214e75f7d9ff3f5c2dd04a505988445f80fcd1",
+      "files": {
+        "list": "/methodology/seals/57/list.txt",
+        "tokens": [
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-12T04:50:00Z",
+            "file": "/methodology/seals/57/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "created_at": "2026-12-11T04:50:01.10841+00:00",
+      "cohort_count": 60,
+      "list_sha256": "a78baf2f87ea3a08ed4af2d73ab6f40af30e21b3f3fbe5d186007a2bf421bf6d",
+      "files": {
+        "list": "/methodology/seals/56/list.txt",
+        "tokens": [
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-11T04:50:00Z",
+            "file": "/methodology/seals/56/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "created_at": "2026-12-10T04:50:01.657968+00:00",
+      "cohort_count": 92,
+      "list_sha256": "30e1847ec709798f2f068f64e19d8d8953407a6968fa8abc8b648012170730f0",
+      "files": {
+        "list": "/methodology/seals/55/list.txt",
+        "tokens": [
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-10T04:50:01Z",
+            "file": "/methodology/seals/55/digicert.tst"
+          }
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "created_at": "2026-12-09T04:50:01.568868+00:00",
+      "cohort_count": 31,
+      "list_sha256": "a9fca07b13dcce19bfd50f744a74a90bd5447fb2bd3176ae9a4937ea798406e2",
+      "files": {
+        "list": "/methodology/seals/54/list.txt",
+        "tokens": [
+          {
+            "tsa": "digicert",
+            "gen_time": "2026-12-09T04:50:01Z",
+            "file": "/methodology/seals/54/digicert.tst"
+          }
+        ]
+      }
+    },
     {
       "id": 53,
       "created_at": "2026-12-08T04:50:02.032369+00:00",
