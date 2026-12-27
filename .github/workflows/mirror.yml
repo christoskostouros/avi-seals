@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
       - name: Κατέβασμα νέων αγκυρών
         env:
-          AVI_BASE_URL: ${{ vars.AVI_BASE_URL || 'https://ai-visibility-index-livid.vercel.app' }}
+          AVI_BASE_URL: ${{ vars.AVI_BASE_URL || 'https://avi.tekmirio.ai' }}
         run: python3 -I scripts/mirror.py
       - name: Commit (μόνο αν ήρθε κάτι νέο)
         run: |

@@ -1,6 +1,6 @@
 # avi-seals — δημόσιος καθρέφτης των σφραγίδων του AI Visibility Index
 
-Ο [AI Visibility Index](https://ai-visibility-index-livid.vercel.app/methodology) μετρά κάθε μέρα τι απαντούν τα AI
+Ο [AI Visibility Index](https://avi.tekmirio.ai/methodology) μετρά κάθε μέρα τι απαντούν τα AI
 (ChatGPT, Gemini, AI Mode) σε πραγματικές ερωτήσεις καταναλωτών στην Ελλάδα, ανά κλάδο. Κάθε μέρα μέτρησης κλείνει με
 μια **σφραγίδα** (SHA-256 πάνω στις απαντήσεις, το πλαίσιο ερωτήσεων και τον χάρτη του κλάδου). Κάθε πρωί στις 07:50
 ώρα Ελλάδας, οι νέες σφραγίδες μπαίνουν σε μια λίστα και η λίστα παίρνει **χρονοσφραγίδα RFC 3161** από δύο
@@ -8,7 +8,7 @@
 
 Αυτό το αποθετήριο είναι ένα αντίγραφο κάθε άγκυρας **έξω από τα χέρια μας**: ένα GitHub Action (στους servers του
 GitHub, όχι σε δικό μας μηχάνημα) κατεβάζει κάθε μέρα στις 08:30 ώρα Ελλάδας ό,τι νέο δημοσιεύει η σελίδα
-[/methodology/seals](https://ai-visibility-index-livid.vercel.app/methodology/seals) και το κάνει commit. Το ιστορικό
+[/methodology/seals](https://avi.tekmirio.ai/methodology/seals) και το κάνει commit. Το ιστορικό
 του git δείχνει **πότε** κατέβηκε το καθένα· η υπογραφή της υπηρεσίας δείχνει **πότε υπήρχε** η λίστα. Ό,τι μπήκε
 δεν ξαναγράφεται ποτέ (append-only).
 
@@ -61,12 +61,12 @@ openssl ts -reply -in anchors/<id>/freetsa.tst -token_in -text
 **4. Από τη σφραγίδα στα δεδομένα.** Στη σελίδα κάθε επιχείρησης (`/index/<domain>`) η γραμμή «Σφραγίδα μέτρησης»
 δείχνει τα 12 πρώτα ψηφία της σφραγίδας της ημέρας· βρες τη γραμμή του `list.txt` που τα έχει μετά το κενό. Τι
 μπαίνει στο αποτύπωμα και πώς ξαναϋπολογίζεται από τα αποθηκευμένα πεδία της μέρας:
-[/methodology#seal](https://ai-visibility-index-livid.vercel.app/methodology#seal).
+[/methodology#seal](https://avi.tekmirio.ai/methodology#seal).
 
 ## Τι ΔΕΝ αποδεικνύει
 
 Η χρονοσφραγίδα αποδεικνύει ότι **αυτή η λίστα υπήρχε εκείνη την ώρα** και δεν άλλαξε από τότε. Δεν αποδεικνύει ότι
-οι μετρήσεις είναι σωστές — αυτό το κρίνει η [μεθοδολογία](https://ai-visibility-index-livid.vercel.app/methodology)
+οι μετρήσεις είναι σωστές — αυτό το κρίνει η [μεθοδολογία](https://avi.tekmirio.ai/methodology)
 και τα ίδια τα αποθηκευμένα δεδομένα.
 
 ---

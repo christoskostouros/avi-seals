@@ -18,7 +18,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-BASE = os.environ.get("AVI_BASE_URL", "https://ai-visibility-index-livid.vercel.app").rstrip("/")
+BASE = os.environ.get("AVI_BASE_URL", "https://avi.tekmirio.ai").rstrip("/")
 ROOT = Path(__file__).resolve().parent.parent
 ANCHORS = ROOT / "anchors"
 UA = "avi-seals-mirror/1.0 (+https://github.com/christoskostouros/avi-seals)"
@@ -31,15 +31,16 @@ def fetch(path: str) -> bytes:
 
 
 def main() -> int:
+    # Αν το ευρετήριο δεν διαβαστεί, το αντίγραφο δεν έγινε και η εκτέλεση αποτυγχάνει (το GitHub στέλνει email). Ως τις
+    # 27/12/2026 τέλειωνε σαν επιτυχία, και έτσι δεν φάνηκε ότι από τις 9/12 δεν κατέβαινε τίποτα.
     try:
         index = json.loads(fetch("/methodology/seals/index.json"))
-    except urllib.error.HTTPError as e:
-        # 404 = η σελίδα δεν έχει ακόμη το ευρετήριο (πριν το deploy)· 503 = η βάση δεν απάντησε. Όχι σφάλμα του καθρέφτη.
-        print(f"index.json: HTTP {e.code} — nothing mirrored this run")
-        return 0
+    except (urllib.error.URLError, ValueError) as e:
+        print(f"index.json: {e} - nothing mirrored this run", file=sys.stderr)
+        return 1
     anchors = index.get("anchors", [])
     (ROOT / "index.json").write_bytes(json.dumps(index, ensure_ascii=False, indent=2).encode("utf-8") + b"\n")
-    new, checked = 0, 0
+    new, checked, bad = 0, 0, 0
     for a in sorted(anchors, key=lambda x: x["id"]):
         d = ANCHORS / str(a["id"])
         meta = d / "meta.json"
@@ -54,6 +55,7 @@ def main() -> int:
             for p in d.iterdir():
                 p.unlink()
             d.rmdir()
+            bad += 1
             continue
         (d / "list.txt").write_bytes(list_bytes)
         tokens = []
@@ -71,8 +73,8 @@ def main() -> int:
         )
         new += 1
         print(f"anchor {a['id']}: mirrored ({a['cohort_count']} seals, {len(tokens)} timestamps)")
-    print(f"done: {new} new, {checked} already present, {len(anchors)} in index")
-    return 0
+    print(f"done: {new} new, {checked} already present, {len(anchors)} in index, {bad} refused")
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":
